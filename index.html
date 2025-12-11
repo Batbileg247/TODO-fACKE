@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>To-Do List</title>
+  </head>
+  <body class="body">
+    <div class="box">
+      <div class="container">
+        <div class="header">
+          <div class="htext">To-Do list</div>
+          <div class="add">
+            <div>
+              <input
+                class="bichih"
+                type="text"
+                id="input"
+                placeholder="Add a new task..."
+              />
+            </div>
+            <button class="nemeh" id="add">Add</button>
+          </div>
+          <div class="filter">
+            <button id="all" class=" filterb active">All</button>
+            <button id="active" class="filterb">Active</button>
+            <button id="comp" class="filterb">Completed</button>
+          </div>
+        </div>
+        <div class="task" id="tasktxt"></div>
+        <div class="texttom" id="counter">No tasks yet. Add one above!</div>
+      </div>
+      <div class="textout">
+        <p class="text">Powered by</p>
+        <p  class="blue text">Pinecone academy</p>
+      </div>
+    </div>
+    <script src="./java.js"></script>
+  </body>
+</html>
